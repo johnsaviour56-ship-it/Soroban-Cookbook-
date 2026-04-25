@@ -1,0 +1,276 @@
+/* =============================================================================
+   Soroban Cookbook — Badge & Tag System
+   Shared stylesheet for difficulty, category, and status badges.
+   Supports small / medium / large sizes and light + dark themes.
+   ============================================================================= */
+
+/* ---------------------------------------------------------------------------
+   Base badge
+   --------------------------------------------------------------------------- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  font-family: inherit;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  border-radius: 9999px;   /* pill shape */
+  border: 1px solid transparent;
+  cursor: default;
+  text-decoration: none;
+}
+
+/* ---------------------------------------------------------------------------
+   Size modifiers
+   --------------------------------------------------------------------------- */
+.badge-sm {
+  font-size: 0.70rem;
+  padding: 0.2em 0.55em;
+}
+
+.badge-md {
+  font-size: 0.80rem;
+  padding: 0.3em 0.75em;
+}
+
+.badge-lg {
+  font-size: 0.90rem;
+  padding: 0.4em 1em;
+}
+
+/* Default size when no modifier is given */
+.badge:not(.badge-sm):not(.badge-lg) {
+  font-size: 0.80rem;
+  padding: 0.3em 0.75em;
+}
+
+/* ---------------------------------------------------------------------------
+   Difficulty variants
+   --------------------------------------------------------------------------- */
+.badge-beginner {
+  background-color: #d1fae5;
+  color: #065f46;
+  border-color: #6ee7b7;
+}
+
+.badge-intermediate {
+  background-color: #fef3c7;
+  color: #78350f;
+  border-color: #fcd34d;
+}
+
+.badge-advanced {
+  background-color: #fee2e2;
+  color: #7f1d1d;
+  border-color: #fca5a5;
+}
+
+/* ---------------------------------------------------------------------------
+   Category variants
+   --------------------------------------------------------------------------- */
+.badge-defi {
+  background-color: #ede9fe;
+  color: #4c1d95;
+  border-color: #c4b5fd;
+}
+
+.badge-nft {
+  background-color: #fce7f3;
+  color: #831843;
+  border-color: #f9a8d4;
+}
+
+.badge-governance {
+  background-color: #e0f2fe;
+  color: #0c4a6e;
+  border-color: #7dd3fc;
+}
+
+.badge-token {
+  background-color: #ecfdf5;
+  color: #064e3b;
+  border-color: #6ee7b7;
+}
+
+.badge-storage {
+  background-color: #f0fdf4;
+  color: #14532d;
+  border-color: #86efac;
+}
+
+.badge-auth {
+  background-color: #fff7ed;
+  color: #7c2d12;
+  border-color: #fdba74;
+}
+
+/* ---------------------------------------------------------------------------
+   Status variants
+   --------------------------------------------------------------------------- */
+.badge-stable {
+  background-color: #d1fae5;
+  color: #065f46;
+  border-color: #6ee7b7;
+}
+
+.badge-beta {
+  background-color: #fef3c7;
+  color: #78350f;
+  border-color: #fcd34d;
+}
+
+.badge-deprecated {
+  background-color: #f3f4f6;
+  color: #374151;
+  border-color: #d1d5db;
+  text-decoration: line-through;
+}
+
+.badge-new {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+  border-color: #93c5fd;
+}
+
+.badge-wip {
+  background-color: #fef9c3;
+  color: #713f12;
+  border-color: #fde047;
+}
+
+/* ---------------------------------------------------------------------------
+   Dark mode overrides
+   Uses mdBook's built-in .navy and .coal theme classes on <html>.
+   --------------------------------------------------------------------------- */
+.navy .badge-beginner,
+.coal .badge-beginner,
+.ayu .badge-beginner {
+  background-color: #064e3b;
+  color: #a7f3d0;
+  border-color: #059669;
+}
+
+.navy .badge-intermediate,
+.coal .badge-intermediate,
+.ayu .badge-intermediate {
+  background-color: #451a03;
+  color: #fde68a;
+  border-color: #d97706;
+}
+
+.navy .badge-advanced,
+.coal .badge-advanced,
+.ayu .badge-advanced {
+  background-color: #450a0a;
+  color: #fecaca;
+  border-color: #dc2626;
+}
+
+.navy .badge-defi,
+.coal .badge-defi,
+.ayu .badge-defi {
+  background-color: #2e1065;
+  color: #ddd6fe;
+  border-color: #7c3aed;
+}
+
+.navy .badge-nft,
+.coal .badge-nft,
+.ayu .badge-nft {
+  background-color: #500724;
+  color: #fbcfe8;
+  border-color: #db2777;
+}
+
+.navy .badge-governance,
+.coal .badge-governance,
+.ayu .badge-governance {
+  background-color: #082f49;
+  color: #bae6fd;
+  border-color: #0284c7;
+}
+
+.navy .badge-token,
+.coal .badge-token,
+.ayu .badge-token {
+  background-color: #022c22;
+  color: #a7f3d0;
+  border-color: #059669;
+}
+
+.navy .badge-storage,
+.coal .badge-storage,
+.ayu .badge-storage {
+  background-color: #052e16;
+  color: #bbf7d0;
+  border-color: #16a34a;
+}
+
+.navy .badge-auth,
+.coal .badge-auth,
+.ayu .badge-auth {
+  background-color: #431407;
+  color: #fed7aa;
+  border-color: #ea580c;
+}
+
+.navy .badge-stable,
+.coal .badge-stable,
+.ayu .badge-stable {
+  background-color: #064e3b;
+  color: #a7f3d0;
+  border-color: #059669;
+}
+
+.navy .badge-beta,
+.coal .badge-beta,
+.ayu .badge-beta {
+  background-color: #451a03;
+  color: #fde68a;
+  border-color: #d97706;
+}
+
+.navy .badge-deprecated,
+.coal .badge-deprecated,
+.ayu .badge-deprecated {
+  background-color: #1f2937;
+  color: #9ca3af;
+  border-color: #4b5563;
+}
+
+.navy .badge-new,
+.coal .badge-new,
+.ayu .badge-new {
+  background-color: #1e3a8a;
+  color: #bfdbfe;
+  border-color: #3b82f6;
+}
+
+.navy .badge-wip,
+.coal .badge-wip,
+.ayu .badge-wip {
+  background-color: #422006;
+  color: #fef08a;
+  border-color: #ca8a04;
+}
+
+/* ---------------------------------------------------------------------------
+   Badge group — horizontal list of badges
+   --------------------------------------------------------------------------- */
+.badge-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  align-items: center;
+}
+
+/* ---------------------------------------------------------------------------
+   Responsive: stack badge groups on very narrow viewports
+   --------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  .badge-group {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -353,6 +353,61 @@ map![&env, (key1, val1), (key2, val2)]
 - [Examples](../examples/)
 - [Discord](https://discord.gg/stellardev)
 
+## 🏷️ Badge & Tag Reference
+
+Badges are used throughout the cookbook to communicate difficulty, category, and status at a glance.
+
+### Difficulty
+
+<div class="badge-group">
+  <span class="badge badge-beginner badge-md">Beginner</span>
+  <span class="badge badge-intermediate badge-md">Intermediate</span>
+  <span class="badge badge-advanced badge-md">Advanced</span>
+</div>
+
+### Category
+
+<div class="badge-group">
+  <span class="badge badge-defi badge-md">DeFi</span>
+  <span class="badge badge-nft badge-md">NFT</span>
+  <span class="badge badge-governance badge-md">Governance</span>
+  <span class="badge badge-token badge-md">Token</span>
+  <span class="badge badge-storage badge-md">Storage</span>
+  <span class="badge badge-auth badge-md">Auth</span>
+</div>
+
+### Status
+
+<div class="badge-group">
+  <span class="badge badge-stable badge-md">Stable</span>
+  <span class="badge badge-beta badge-md">Beta</span>
+  <span class="badge badge-new badge-md">New</span>
+  <span class="badge badge-wip badge-md">WIP</span>
+  <span class="badge badge-deprecated badge-md">Deprecated</span>
+</div>
+
+### Sizes
+
+<div class="badge-group">
+  <span class="badge badge-beginner badge-sm">Small</span>
+  <span class="badge badge-beginner badge-md">Medium</span>
+  <span class="badge badge-beginner badge-lg">Large</span>
+</div>
+
+### Usage in Markdown
+
+```html
+<!-- Single badge -->
+<span class="badge badge-beginner badge-sm">Beginner</span>
+
+<!-- Group of badges -->
+<div class="badge-group">
+  <span class="badge badge-intermediate badge-sm">Intermediate</span>
+  <span class="badge badge-defi badge-sm">DeFi</span>
+  <span class="badge badge-stable badge-sm">Stable</span>
+</div>
+```
+
 ---
 
 **Keep this handy while coding!** 📚

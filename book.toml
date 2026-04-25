@@ -13,6 +13,7 @@ default-theme = "rust"
 preferred-dark-theme = "navy"
 git-repository-url = "https://github.com/Soroban-Cookbook/Soroban-Cookbook"
 edit-url-template = "https://github.com/Soroban-Cookbook/Soroban-Cookbook/edit/main/{path}"
+additional-css = ["book/src/theme/badges.css"]
 
 [output.html.search]
 enable = true
